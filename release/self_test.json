@@ -1,0 +1,24 @@
+{
+  "app_name": "Reverse Tunnel Manager",
+  "version": "1.0.0",
+  "is_admin": false,
+  "current_user": "1",
+  "computer_name": "WIN-ODEHIGBSNB0",
+  "scripts_dir": "C:\\Users\\1\\AppData\\Local\\Temp\\_MEI21242\\scripts",
+  "script_exists": true,
+  "bat_exists": true,
+  "default_log_path": "C:\\Users\\1\\AppData\\Local\\Temp\\setup_windows_reverse_tunnel.log",
+  "bootstrap_key_found": "C:\\Users\\1\\.ssh\\id_rsa_oc_ivan",
+  "network_probe_ok": true,
+  "network_probe_message": "46.225.218.192:22 reachable",
+  "dry_run_returncode": 0,
+  "dry_run_stdout": "Script: \"C:\\Users\\1\\AppData\\Local\\Temp\\rtm_selftest_rkw8k1eu\\setup_windows_reverse_tunnel.ps1\"\nHost: 46.225.218.192\nUser: root\nRemote port: 2224\nLocal port: 22\nLog: \"C:\\Users\\1\\AppData\\Local\\Temp\\setup_windows_reverse_tunnel.log\"\nBootstrap key: \"C:\\Users\\1\\.ssh\\id_rsa_oc_ivan\"\n",
+  "dry_run_stderr": "",
+  "exported_files": {
+    "script": "C:\\Users\\1\\AppData\\Local\\Temp\\rtm_selftest_rkw8k1eu\\setup_windows_reverse_tunnel.ps1",
+    "launcher": "C:\\Users\\1\\AppData\\Local\\Temp\\rtm_selftest_rkw8k1eu\\setup_windows_reverse_tunnel_admin.bat",
+    "readme": "C:\\Users\\1\\AppData\\Local\\Temp\\rtm_selftest_rkw8k1eu\\README_FIRST.txt"
+  },
+  "result_alias_command": "ssh back-win-odehigbsnb0-2224",
+  "result_connect_command": "ssh -p 2224 1@127.0.0.1"
+}
